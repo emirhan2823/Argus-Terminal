@@ -41,7 +41,7 @@ class AlphaVantageService: DataProvider {
     }
     
     private func fetchTreasury(maturity: String) async throws -> Double {
-        let apiKey = Secrets.shared.alphaVantage
+        let apiKey = Secrets.alphaVantageKey
         let urlString = "\(self.baseURL)?function=TREASURY_YIELD&interval=daily&maturity=\(maturity)&apikey=\(apiKey)"
         guard let url = URL(string: urlString) else { throw URLError(.badURL) }
         

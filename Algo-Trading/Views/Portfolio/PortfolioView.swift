@@ -1,3 +1,5 @@
+import SwiftUI
+
 // MARK: - Helper for Scroll Offset
 struct ViewOffsetKey: PreferenceKey {
     static var defaultValue: CGFloat = 0
