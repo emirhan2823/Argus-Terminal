@@ -35,3 +35,4 @@ Algo-Trading/Services/Secrets.swift
 Algo-Trading/Services/ChironLLMAdapter.swift
 Algo-Trading/Services/GeminiNewsService.swift
 Algo-Trading/Services/GroqClient.swift
+Algo-Trading/Services/MimirModule/GroqClient.swift
